@@ -11,7 +11,6 @@
 - ✔  My Digital Protfolio :  https://amanverma21.vercel.app/
 - 💻 My Leetcode Profile : https://leetcode.com/amanverma21/
 - 💻 My GeeksforGeeks Profile : https://auth.geeksforgeeks.org/user/averma2k19/profile
-- 💻 My Codeforces Profile : https://codeforces.com/profile/amanverma21
 - 📫 How to reach me on LinkedIn: https://www.linkedin.com/in/amanvermain/
 
 💻 *Languages and Tools:* 🛠️<br>
